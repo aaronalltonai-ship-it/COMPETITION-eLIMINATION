@@ -1,0 +1,5 @@
+{
+  "name": "CompeteMap",
+  "description": "Analyze your local competition, see them on a map, and get actionable strategies to beat them.",
+  "requestFramePermissions": ["geolocation"]
+}
